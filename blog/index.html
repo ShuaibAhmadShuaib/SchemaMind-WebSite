@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>if (location.protocol !== 'file:' && !/\/$|\.html$/.test(location.pathname)) document.write('<base href="' + location.pathname + '/">');</script>
+    <title>Blog · SchemaMind</title>
+    <meta name="description" content="Articles on Generative Data Intelligence and Blind Document Reasoning." />
+    <link rel="canonical" href="https://schemamind.tech/blog/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blog · SchemaMind" />
+    <meta property="og:description" content="Articles on Generative Data Intelligence and Blind Document Reasoning." />
+    <meta property="og:url" content="https://schemamind.tech/blog/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+    <nav>
+        <a href="../" class="nav-brand">
+            <img src="../schemamind.png" alt="SchemaMind" style="height:52px;width:auto;mix-blend-mode:lighten;" />
+        </a>
+        <div class="nav-links" id="nav-links">
+            <div class="nav-item"><a href="../" class="nav-link" data-section="hero">Home</a></div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Why <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../#reality" class="nav-link" data-section="reality"><i class="fa-solid fa-database"></i> The Problem</a>
+                    <a href="../#value" class="nav-link" data-section="value"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+                    <a href="../#agent-runtime" class="nav-link" data-section="agent-runtime"><i class="fa-solid fa-robot"></i> How It Works</a>
+                </div>
+            </div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Platform <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../#platform" class="nav-link" data-section="platform"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+                    <a href="../#comparison-matrix-section" class="nav-link" data-section="comparison-matrix-section"><i class="fa-solid fa-table"></i> Architecture</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../#use-cases" class="nav-link" data-section="use-cases">Solutions</a></div>
+            <div class="nav-item active">
+                <button aria-haspopup="true">Blog <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu blog-menu">
+                    <a href="../blog/" aria-current="page" class="nav-link active"><i class="fa-solid fa-newspaper"></i> All articles</a>
+                    <a href="../blog/generative-data-intelligence/" class="nav-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+                    <a href="../blog/blind-document-reasoning/" class="nav-link"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../benchmark/" class="nav-link">Benchmark</a></div>
+            <div class="nav-item"><a href="../#vision-cta" class="nav-link" data-section="vision-cta">Vision</a></div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="../" class="mobile-link"><i class="fa-solid fa-house"></i> Home</a>
+        <div class="mobile-group-label">Why</div>
+        <a href="../#reality" class="mobile-link"><i class="fa-solid fa-database"></i> The Problem</a>
+        <a href="../#value" class="mobile-link"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+        <a href="../#agent-runtime" class="mobile-link"><i class="fa-solid fa-robot"></i> How It Works</a>
+        <div class="mobile-group-label">Platform</div>
+        <a href="../#platform" class="mobile-link"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+        <a href="../#comparison-matrix-section" class="mobile-link"><i class="fa-solid fa-table"></i> Architecture</a>
+        <div class="mobile-group-label">Solutions</div>
+        <a href="../#use-cases" class="mobile-link"><i class="fa-solid fa-industry"></i> Use Cases</a>
+        <div class="mobile-group-label">Blog</div>
+        <a href="../blog/" class="mobile-link"><i class="fa-solid fa-newspaper"></i> All articles</a>
+        <a href="../blog/generative-data-intelligence/" class="mobile-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+        <a href="../blog/blind-document-reasoning/" class="mobile-link"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+        <div class="mobile-group-label">Benchmark</div>
+        <a href="../benchmark/" class="mobile-link"><i class="fa-solid fa-chart-simple"></i> Results</a>
+        <div class="mobile-group-label">Vision</div>
+        <a href="../#vision-cta" class="mobile-link"><i class="fa-solid fa-eye"></i> Vision</a>
+    </div>
+
+    <section class="subpage" id="blog">
+        <div class="enterprise-shell">
+            <div class="section-overline">BLOG</div>
+            <h1 class="section-title">Ideas behind SchemaMind</h1>
+            <p class="page-intro">How enterprise data can answer questions directly, and how documents can be read without giving away what they say.</p>
+            <div class="post-grid">
+                <!-- To add an article: copy one block below and point it to the new folder -->
+                <a class="post-card" href="../blog/generative-data-intelligence/">
+                    <h2>What is Generative Data Intelligence?</h2>
+                    <p>An intelligence layer that finds how your data relates and answers questions across databases, spreadsheets and documents where they already live.</p>
+                    <span>Read the article <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a class="post-card bdr" href="../blog/blind-document-reasoning/">
+                    <h2>Reading structure without reading words</h2>
+                    <p>How Blind Document Reasoning extracts tables and fields without the AI model seeing the text, across Indian languages, and what that means under the DPDP Act.</p>
+                    <span>Read the article <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section><footer class="site-footer"><div class="vision-footer">
+                <div class="vision-founder-block"><div class="vision-founder-avatar"><i class="fa-solid fa-building"></i></div><div class="vision-founder-info"><p class="vision-founder-name">SchemaMind</p><p class="vision-founder-title">Generative Data Intelligence Platform</p></div></div>
+                <div class="vision-contact-block">
+                    <div class="vision-contact-item"><i class="fa-solid fa-envelope"></i><p><a href="mailto:info@schemamind.tech">info@schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-solid fa-globe"></i><p><a href="https://www.schemamind.tech" target="_blank" rel="noopener noreferrer">www.schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-brands fa-linkedin"></i><p><a href="https://www.linkedin.com/company/schemamind" target="_blank" rel="noopener noreferrer">@schemamind</a></p></div>
+                </div>
+            </div>
+        </footer>
+    <script src="../assets/site.js"></script>
+</body>
+</html>

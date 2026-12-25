@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>if (location.protocol !== 'file:' && !/\/$|\.html$/.test(location.pathname)) document.write('<base href="' + location.pathname + '/">');</script>
+    <title>Blind Document Reasoning · SchemaMind</title>
+    <meta name="description" content="How SchemaMind turns documents into structured data without showing their words to the AI model, across Indian languages." />
+    <link rel="canonical" href="https://schemamind.tech/blog/blind-document-reasoning/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blind Document Reasoning · SchemaMind" />
+    <meta property="og:description" content="How SchemaMind turns documents into structured data without showing their words to the AI model, across Indian languages." />
+    <meta property="og:url" content="https://schemamind.tech/blog/blind-document-reasoning/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="../../assets/site.css" />
+</head>
+<body>
+    <nav>
+        <a href="../../" class="nav-brand">
+            <img src="../../schemamind.png" alt="SchemaMind" style="height:52px;width:auto;mix-blend-mode:lighten;" />
+        </a>
+        <div class="nav-links" id="nav-links">
+            <div class="nav-item"><a href="../../" class="nav-link" data-section="hero">Home</a></div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Why <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../../#reality" class="nav-link" data-section="reality"><i class="fa-solid fa-database"></i> The Problem</a>
+                    <a href="../../#value" class="nav-link" data-section="value"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+                    <a href="../../#agent-runtime" class="nav-link" data-section="agent-runtime"><i class="fa-solid fa-robot"></i> How It Works</a>
+                </div>
+            </div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Platform <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../../#platform" class="nav-link" data-section="platform"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+                    <a href="../../#comparison-matrix-section" class="nav-link" data-section="comparison-matrix-section"><i class="fa-solid fa-table"></i> Architecture</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../../#use-cases" class="nav-link" data-section="use-cases">Solutions</a></div>
+            <div class="nav-item active">
+                <button aria-haspopup="true">Blog <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu blog-menu">
+                    <a href="../../blog/" class="nav-link"><i class="fa-solid fa-newspaper"></i> All articles</a>
+                    <a href="../../blog/generative-data-intelligence/" class="nav-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+                    <a href="../../blog/blind-document-reasoning/" aria-current="page" class="nav-link active"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../../benchmark/" class="nav-link">Benchmark</a></div>
+            <div class="nav-item"><a href="../../#vision-cta" class="nav-link" data-section="vision-cta">Vision</a></div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="../../" class="mobile-link"><i class="fa-solid fa-house"></i> Home</a>
+        <div class="mobile-group-label">Why</div>
+        <a href="../../#reality" class="mobile-link"><i class="fa-solid fa-database"></i> The Problem</a>
+        <a href="../../#value" class="mobile-link"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+        <a href="../../#agent-runtime" class="mobile-link"><i class="fa-solid fa-robot"></i> How It Works</a>
+        <div class="mobile-group-label">Platform</div>
+        <a href="../../#platform" class="mobile-link"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+        <a href="../../#comparison-matrix-section" class="mobile-link"><i class="fa-solid fa-table"></i> Architecture</a>
+        <div class="mobile-group-label">Solutions</div>
+        <a href="../../#use-cases" class="mobile-link"><i class="fa-solid fa-industry"></i> Use Cases</a>
+        <div class="mobile-group-label">Blog</div>
+        <a href="../../blog/" class="mobile-link"><i class="fa-solid fa-newspaper"></i> All articles</a>
+        <a href="../../blog/generative-data-intelligence/" class="mobile-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+        <a href="../../blog/blind-document-reasoning/" class="mobile-link"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+        <div class="mobile-group-label">Benchmark</div>
+        <a href="../../benchmark/" class="mobile-link"><i class="fa-solid fa-chart-simple"></i> Results</a>
+        <div class="mobile-group-label">Vision</div>
+        <a href="../../#vision-cta" class="mobile-link"><i class="fa-solid fa-eye"></i> Vision</a>
+    </div>
+
+    <section class="subpage" id="blog-bdr" style="background:#0f172a;">
+        <div class="enterprise-shell">
+            <article class="blog-article">
+                <a class="back-link" href="../../blog/"><i class="fa-solid fa-arrow-left"></i> All articles</a>
+                <h1 class="section-title">Reading structure without reading words</h1>
+                <p class="blog-lede">Policies, contracts and statements hold the tables and thresholds that decide real outcomes. Blind Document Reasoning turns them into structured data without the reasoning step ever seeing what they say.</p>
+
+                <h3>Documents hold your rules</h3>
+                <p>Rate tables, limits, schedules and terms are written for people to read, not for systems. The usual options both fall short. Templates break as soon as a layout changes. Sending whole documents to an AI model raises hard questions about confidentiality, and an altered value looks exactly like a correct one.</p>
+
+                <h3>Structure lives in the layout</h3>
+                <p>Show someone only where text sits on a page, which lines are emphasised, and whether each item looks like a number, a date or a word, and they can usually tell where a table begins, which row is the header and which value belongs to which label. Think of recognising a table in a document written in a language you cannot read.</p>
+                <div class="blog-views">
+                    <div class="blog-view">
+                        <div class="blog-view-title">What stays inside</div>
+                        <table>
+                            <tr><th>Rating</th><th>Limit</th><th>Review</th></tr>
+                            <tr><td>High</td><td>25%</td><td>30 days</td></tr>
+                            <tr><td>Medium</td><td>40%</td><td>60 days</td></tr>
+                            <tr><td>Low</td><td>60%</td><td>90 days</td></tr>
+                        </table>
+                    </div>
+                    <div class="blog-arrow"><i class="fa-solid fa-arrow-right"></i>layout only</div>
+                    <div class="blog-view" role="img" aria-label="The same table with the words removed: only positions, emphasis and value shapes remain">
+                        <div class="blog-view-title">What the reasoner sees</div>
+                        <div class="blog-bars">
+                            <div class="blog-bar head"></div><div class="blog-bar head"></div><div class="blog-bar head"></div>
+                            <div class="blog-bar"></div><div class="blog-bar num"></div><div class="blog-bar num"></div>
+                            <div class="blog-bar"></div><div class="blog-bar num"></div><div class="blog-bar num"></div>
+                            <div class="blog-bar"></div><div class="blog-bar num"></div><div class="blog-bar num"></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="blog-caption">Alignment, emphasis and the shape of values survive. The words, names and figures do not. (Illustrative example.)</p>
+
+                <h3>How it works</h3>
+                <div class="blog-steps four">
+                    <div class="blog-step"><b>Abstract</b><span>The page is reduced to its layout: positions, emphasis and value shapes, with the words removed.</span></div>
+                    <div class="blog-step key"><b>Propose</b><span>The reasoning step suggests tables and labelled fields, pointing to elements rather than repeating text.</span></div>
+                    <div class="blog-step key"><b>Verify</b><span>The proposal is checked against the page&rsquo;s own geometry; where they disagree, the page wins.</span></div>
+                    <div class="blog-step"><b>Restore</b><span>The text is put back inside your environment, as tables that join with any other source.</span></div>
+                </div>
+
+                <h3>Why it matters</h3>
+                <ul class="blog-points">
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Confidential by design.</b> The reasoning step never receives the content, so privacy does not rest on a promise.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>No templates.</b> New layouts need no new rules, because the system reasons about layout in general.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Language agnostic.</b> It reasons about layout, not vocabulary, so the same approach applies to documents in any language, with no translation and no retraining.</span></li>
+                </ul>
+
+                <h3>One method, many Indian languages</h3>
+                <p>Blind Document Reasoning is language agnostic. An invoice total sits in the same place and has the same shape whether it is written in Hindi, Kannada, Bengali or Tamil, so the reasoner sees the same thing each time.</p>
+                <div class="lang-grid">
+                    <div class="lang-card"><span class="lang-name">हिन्दी · Hindi</span><div class="lang-row"><span>कुल राशि</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">ಕನ್ನಡ · Kannada</span><div class="lang-row"><span>ಒಟ್ಟು ಮೊತ್ತ</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">বাংলা · Bengali</span><div class="lang-row"><span>মোট টাকা</span><span>₹ ৬৮০.০০</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">தமிழ் · Tamil</span><div class="lang-row"><span>மொத்த தொகை</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                </div>
+                <p class="blog-caption">Four scripts, one shape: the bars show what the reasoner sees. (Illustrative example.)</p>
+                <p>In early trials on Hindi, Kannada and Bengali documents, it recovered every table value, including Bengali digits. The same method is designed for Tamil, Telugu, Malayalam, Marathi, Gujarati and other Indian languages.</p>
+
+                <h3>Built for the DPDP era</h3>
+                <p>India&rsquo;s Digital Personal Data Protection Act, 2023 makes organisations responsible for the personal data they handle, even when an outside processor works on it. Keeping document text away from the AI model supports that duty by design.</p>
+                <ul class="blog-points">
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Less data shared.</b> The model receives the layout. Names, numbers and addresses stay in your environment.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Smaller exposure.</b> A leak at the AI provider would not reveal the text of your documents, because it was never sent.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>In line with the safeguards.</b> The DPDP Rules, 2025 name obfuscation and masking among the security measures. Withholding the text follows the same principle.</span></li>
+                </ul>
+                <p class="blog-caption">Blind Document Reasoning supports DPDP compliance. It does not replace consent, notice, retention or breach obligations.</p>
+
+                <div class="blog-quote">The model proposes the structure. The document&rsquo;s own geometry decides.</div>
+
+                <h3>Honest limits</h3>
+                <p>The current version reads digital PDFs with selectable text. Scanned documents need text recognition first and are not supported yet. Layouts whose structure is carried only by meaning cannot be read from form alone. In those cases the right behaviour is to flag low confidence, not to guess.</p>
+            <div class="next-links"><a href="../../benchmark/#documents">See the benchmark results <i class="fa-solid fa-arrow-right"></i></a><a href="../../blog/generative-data-intelligence/">Next: What is Generative Data Intelligence? <i class="fa-solid fa-arrow-right"></i></a></div>
+            </article>
+        </div>
+    </section><footer class="site-footer"><div class="vision-footer">
+                <div class="vision-founder-block"><div class="vision-founder-avatar"><i class="fa-solid fa-building"></i></div><div class="vision-founder-info"><p class="vision-founder-name">SchemaMind</p><p class="vision-founder-title">Generative Data Intelligence Platform</p></div></div>
+                <div class="vision-contact-block">
+                    <div class="vision-contact-item"><i class="fa-solid fa-envelope"></i><p><a href="mailto:info@schemamind.tech">info@schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-solid fa-globe"></i><p><a href="https://www.schemamind.tech" target="_blank" rel="noopener noreferrer">www.schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-brands fa-linkedin"></i><p><a href="https://www.linkedin.com/company/schemamind" target="_blank" rel="noopener noreferrer">@schemamind</a></p></div>
+                </div>
+            </div>
+        </footer>
+    <script src="../../assets/site.js"></script>
+</body>
+</html>

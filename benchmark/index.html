@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>if (location.protocol !== 'file:' && !/\/$|\.html$/.test(location.pathname)) document.write('<base href="' + location.pathname + '/">');</script>
+    <title>Benchmark · SchemaMind</title>
+    <meta name="description" content="How accurately SchemaMind answers business questions across 100 data sources and reads documents without seeing their text." />
+    <link rel="canonical" href="https://schemamind.tech/benchmark/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Benchmark · SchemaMind" />
+    <meta property="og:description" content="How accurately SchemaMind answers business questions across 100 data sources and reads documents without seeing their text." />
+    <meta property="og:url" content="https://schemamind.tech/benchmark/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="../assets/site.css" />
+</head>
+<body>
+    <nav>
+        <a href="../" class="nav-brand">
+            <img src="../schemamind.png" alt="SchemaMind" style="height:52px;width:auto;mix-blend-mode:lighten;" />
+        </a>
+        <div class="nav-links" id="nav-links">
+            <div class="nav-item"><a href="../" class="nav-link" data-section="hero">Home</a></div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Why <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../#reality" class="nav-link" data-section="reality"><i class="fa-solid fa-database"></i> The Problem</a>
+                    <a href="../#value" class="nav-link" data-section="value"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+                    <a href="../#agent-runtime" class="nav-link" data-section="agent-runtime"><i class="fa-solid fa-robot"></i> How It Works</a>
+                </div>
+            </div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Platform <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu">
+                    <a href="../#platform" class="nav-link" data-section="platform"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+                    <a href="../#comparison-matrix-section" class="nav-link" data-section="comparison-matrix-section"><i class="fa-solid fa-table"></i> Architecture</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../#use-cases" class="nav-link" data-section="use-cases">Solutions</a></div>
+            <div class="nav-item">
+                <button aria-haspopup="true">Blog <i class="fa-solid fa-chevron-down chevron"></i></button>
+                <div class="dropdown-menu blog-menu">
+                    <a href="../blog/" class="nav-link"><i class="fa-solid fa-newspaper"></i> All articles</a>
+                    <a href="../blog/generative-data-intelligence/" class="nav-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+                    <a href="../blog/blind-document-reasoning/" class="nav-link"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+                </div>
+            </div>
+            <div class="nav-item"><a href="../benchmark/" aria-current="page" class="nav-link active">Benchmark</a></div>
+            <div class="nav-item"><a href="../#vision-cta" class="nav-link" data-section="vision-cta">Vision</a></div>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="../" class="mobile-link"><i class="fa-solid fa-house"></i> Home</a>
+        <div class="mobile-group-label">Why</div>
+        <a href="../#reality" class="mobile-link"><i class="fa-solid fa-database"></i> The Problem</a>
+        <a href="../#value" class="mobile-link"><i class="fa-solid fa-chart-line"></i> Business Outcomes</a>
+        <a href="../#agent-runtime" class="mobile-link"><i class="fa-solid fa-robot"></i> How It Works</a>
+        <div class="mobile-group-label">Platform</div>
+        <a href="../#platform" class="mobile-link"><i class="fa-solid fa-brain"></i> GDI &amp; BDR</a>
+        <a href="../#comparison-matrix-section" class="mobile-link"><i class="fa-solid fa-table"></i> Architecture</a>
+        <div class="mobile-group-label">Solutions</div>
+        <a href="../#use-cases" class="mobile-link"><i class="fa-solid fa-industry"></i> Use Cases</a>
+        <div class="mobile-group-label">Blog</div>
+        <a href="../blog/" class="mobile-link"><i class="fa-solid fa-newspaper"></i> All articles</a>
+        <a href="../blog/generative-data-intelligence/" class="mobile-link"><i class="fa-solid fa-lightbulb"></i> Generative Data Intelligence</a>
+        <a href="../blog/blind-document-reasoning/" class="mobile-link"><i class="fa-solid fa-eye-slash"></i> Blind Document Reasoning</a>
+        <div class="mobile-group-label">Benchmark</div>
+        <a href="../benchmark/" class="mobile-link"><i class="fa-solid fa-chart-simple"></i> Results</a>
+        <div class="mobile-group-label">Vision</div>
+        <a href="../#vision-cta" class="mobile-link"><i class="fa-solid fa-eye"></i> Vision</a>
+    </div>
+
+    <section class="subpage" id="questions">
+        <div class="enterprise-shell bench">
+            <div class="section-overline">BENCHMARK</div>
+            <h1 class="section-title">It answers correctly, or it says it can&rsquo;t.</h1>
+            <p class="page-intro">We tested SchemaMind on 100 business questions about a fictional bank whose data is spread over 100 separate sources: databases, CSV files and Excel workbooks. Every correct answer was worked out in advance from the raw data.</p>
+            <div class="stat-grid">
+                <div class="stat"><b>83</b><span>answered correctly</span></div>
+                <div class="stat"><b>16</b><span>no answer given, instead of a guess</span></div>
+                <div class="stat"><b>1</b><span>answered wrongly</span></div>
+            </div>
+            <p class="bench-note">Put another way, 83 of the 84 answers it gave were right. The wrong one had the right figures but showed country codes where full country names were expected.</p>
+
+            <h2>Harder questions, more sources to connect</h2>
+            <p>Each question needs a number of connections between tables. More connections make a question harder. Bars show the share answered correctly.</p>
+            <div class="bars"><div class="bar-row " title="2 connections: 17 of 20"><span class="bar-label">2 connections</span><span class="bar-track"><i style="width:85%"></i></span><span class="bar-value">17 of 20</span></div><div class="bar-row " title="3 connections: 29 of 30"><span class="bar-label">3 connections</span><span class="bar-track"><i style="width:96.7%"></i></span><span class="bar-value">29 of 30</span></div><div class="bar-row " title="5 connections: 27 of 30"><span class="bar-label">5 connections</span><span class="bar-track"><i style="width:90%"></i></span><span class="bar-value">27 of 30</span></div><div class="bar-row " title="8 to 10 connections: 7 of 10"><span class="bar-label">8 to 10 connections</span><span class="bar-track"><i style="width:70%"></i></span><span class="bar-value">7 of 10</span></div><div class="bar-row " title="11 or more: 3 of 10"><span class="bar-label">11 or more</span><span class="bar-track"><i style="width:30%"></i></span><span class="bar-value">3 of 10</span></div></div>
+            <p>Results are strong up to five connections and drop on the most complex questions, where the system mostly declines to answer. That is where we are working now.</p>
+        </div>
+    </section>
+    <section id="documents" style="background:#0f172a;">
+        <div class="enterprise-shell bench">
+            <div class="section-overline">BLIND DOCUMENT REASONING</div>
+            <h2 class="section-title">Almost as accurate, without showing the text to the AI model.</h2>
+            <p class="page-intro">The same business documents were read two ways with the same AI model: once from layout only, and once with the full text visible.</p>
+            <h2>Table cells read correctly</h2>
+            <div class="bars"><div class="bar-row " title="SchemaMind: 92%"><span class="bar-label">SchemaMind<small>AI model sees layout only</small></span><span class="bar-track"><i style="width:92%"></i></span><span class="bar-value">92%</span></div><div class="bar-row ref" title="Full text given: 93%"><span class="bar-label">Full text given<small>Same AI model</small></span><span class="bar-track"><i style="width:92.8%"></i></span><span class="bar-value">93%</span></div><div class="bar-row ref" title="Open-source tool: 67%"><span class="bar-label">Open-source tool<small>Best of five set-ups, no AI</small></span><span class="bar-track"><i style="width:66.7%"></i></span><span class="bar-value">67%</span></div></div>
+            <div class="bench-table-wrap"><table class="bench-table">
+                <tr><th>Measure</th><th>SchemaMind (layout only)</th><th>Full text given</th></tr>
+                <tr><td>Table cells correct</td><td>92%</td><td>93%</td></tr>
+                <tr><td>Labelled fields correct</td><td>89%</td><td>95%</td></tr>
+                <tr><td>Document words found in what the AI model received</td><td>0</td><td>All text is sent</td></tr>
+                <tr><td>AI usage per document</td><td>14,063 tokens</td><td>16,678 tokens</td></tr>
+                <tr><td>Typical time per document</td><td>28 seconds</td><td>16 seconds</td></tr>
+            </table></div>
+            <p>Privacy costs one point on tables, six points on labelled fields and about 12 seconds per document.</p>
+        </div>
+    </section>
+    <section id="method">
+        <div class="enterprise-shell bench">
+            <h2>How we tested</h2>
+            <ul class="blog-points">
+                <li><i class="fa-solid fa-circle-info"></i><span><b>Our own tests.</b> These are internal results from December 2026. No outside party has checked them yet.</span></li>
+                <li><i class="fa-solid fa-circle-info"></i><span><b>Questions.</b> The bank and its data are invented. The questions use clean columns and exact names, so real data with messier wording can score lower. Each question was run once.</span></li>
+                <li><i class="fa-solid fa-circle-info"></i><span><b>Documents.</b> A small set of digital PDFs such as invoices, receipts and a statement of work, mainly in English. Each was read three times by both AI methods. Scanned documents are not supported yet.</span></li>
+                <li><i class="fa-solid fa-circle-info"></i><span><b>Open-source tools.</b> Three common PDF table libraries in five set-ups, run once each. They extract tables only, so labelled fields are not compared.</span></li>
+            </ul>
+            <div class="next-links"><a href="mailto:info@schemamind.tech?subject=SchemaMind%20on%20our%20data">Try it on your own data <i class="fa-solid fa-arrow-right"></i></a><a href="../blog/blind-document-reasoning/">Read how Blind Document Reasoning works <i class="fa-solid fa-arrow-right"></i></a></div>
+        </div>
+    </section><footer class="site-footer"><div class="vision-footer">
+                <div class="vision-founder-block"><div class="vision-founder-avatar"><i class="fa-solid fa-building"></i></div><div class="vision-founder-info"><p class="vision-founder-name">SchemaMind</p><p class="vision-founder-title">Generative Data Intelligence Platform</p></div></div>
+                <div class="vision-contact-block">
+                    <div class="vision-contact-item"><i class="fa-solid fa-envelope"></i><p><a href="mailto:info@schemamind.tech">info@schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-solid fa-globe"></i><p><a href="https://www.schemamind.tech" target="_blank" rel="noopener noreferrer">www.schemamind.tech</a></p></div>
+                    <div class="vision-contact-item"><i class="fa-brands fa-linkedin"></i><p><a href="https://www.linkedin.com/company/schemamind" target="_blank" rel="noopener noreferrer">@schemamind</a></p></div>
+                </div>
+            </div>
+        </footer>
+    <script src="../assets/site.js"></script>
+</body>
+</html>
