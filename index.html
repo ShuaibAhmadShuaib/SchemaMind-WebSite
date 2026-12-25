@@ -1956,6 +1956,15 @@
   .blog-views { grid-template-columns: 1fr; }
   .blog-arrow i { transform: rotate(90deg); }
 }
+/* ─── BLOG: languages ─── */
+.lang-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:1rem 0 .6rem; }
+.lang-card { border:1px solid var(--border-color); border-radius:14px; padding:14px; background:rgba(30,41,59,.45); }
+.lang-name { display:block; color:var(--primary); font-size:.78rem; font-weight:600; margin-bottom:10px; }
+.lang-row { display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 8px; color:#e2e8f0; font-size:.84rem; line-height:1.6; }
+.lang-shape { display:flex; justify-content:space-between; gap:10px; margin-top:10px; padding-top:12px; border-top:1px dashed var(--border-color); }
+.lang-shape i { height:12px; width:50%; border-radius:3px; background:#475569; }
+.lang-shape i.num { width:34%; background:rgba(56,189,248,.45); }
+@media (max-width: 900px) { .lang-grid { grid-template-columns:1fr 1fr; } }
 .dropdown-menu.blog-menu { min-width: 340px; left: auto; right: 0; }
 .dropdown-menu.blog-menu a { white-space: nowrap; }
 
@@ -2058,7 +2067,7 @@ section .innovation-name { font-size:1.75rem !important; margin:1rem 0 .2rem; li
             <p class="hero-subcopy">Ask across every system and get verified answers in minutes. No pipelines, no manual modelling. Built on two patent-pending innovations:</p>
             <div class="hero-pillars">
                 <a class="hero-pillar" href="#blog-gdi"><span class="pillar-name">Generative Data Intelligence</span><span class="pillar-sub">Reasons across fragmented databases, files and systems</span></a>
-                <a class="hero-pillar bdr" href="#blog-bdr"><span class="pillar-name">Blind Document Reasoning</span><span class="pillar-sub">Turns documents into structured data without reading their words</span></a>
+                <a class="hero-pillar bdr" href="#blog-bdr"><span class="pillar-name">Blind Document Reasoning</span><span class="pillar-sub">Turns documents into structured data without reading their words, across languages</span></a>
             </div>
             <div class="hero-actions">
                 <a class="hero-btn hero-btn-primary" href="#agent-runtime"><i class="fa-solid fa-play"></i> See How It Works</a>
@@ -2193,7 +2202,7 @@ section .innovation-name { font-size:1.75rem !important; margin:1rem 0 .2rem; li
                     <div class="innovation-top"><div class="card-icon-enterprise"><i class="fa-solid fa-eye-slash"></i></div><span class="patent-badge">Patent pending</span></div>
                     <h3 class="innovation-name">Blind Document Reasoning</h3>
                     <div class="innovation-tech">Topology-Based Document Intelligence</div>
-                    <p>Extracts tables, key-value pairs and multi-line values from PDFs. The AI sees only positions and shapes, never the text, and every result is checked against the original page before delivery.</p>
+                    <p>Extracts tables, key-value pairs and multi-line values from PDFs. The AI sees only positions and shapes, never the text, so the same method works across languages International and Indian languages including Hindi, Tamil, Kannada Bengali and others. Every result is checked against the original page before delivery.</p>
                     <a class="innovation-link" href="#blog-bdr">Read: Reading structure without reading words <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
@@ -2336,13 +2345,33 @@ section .innovation-name { font-size:1.75rem !important; margin:1rem 0 .2rem; li
                 <ul class="blog-points">
                     <li><i class="fa-solid fa-check-circle"></i><span><b>Confidential by design.</b> The reasoning step never receives the content, so privacy does not rest on a promise.</span></li>
                     <li><i class="fa-solid fa-check-circle"></i><span><b>No templates.</b> New layouts need no new rules, because the system reasons about layout in general.</span></li>
-                    <li><i class="fa-solid fa-check-circle"></i><span><b>Language agnostic.</b> It reasons about layout, not vocabulary, so the same approach works for documents in any language, with no translation or language-specific rules.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Language agnostic.</b> It reasons about layout, not vocabulary, so the same approach applies to documents in any language, with no translation and no retraining.</span></li>
                 </ul>
+
+                <h3>One method, many Indian languages</h3>
+                <p>Blind Document Reasoning is language agnostic. An invoice total sits in the same place and has the same shape whether it is written in Hindi, Kannada, Bengali or Tamil, so the reasoner sees the same thing each time.</p>
+                <div class="lang-grid">
+                    <div class="lang-card"><span class="lang-name">हिन्दी · Hindi</span><div class="lang-row"><span>कुल राशि</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">ಕನ್ನಡ · Kannada</span><div class="lang-row"><span>ಒಟ್ಟು ಮೊತ್ತ</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">বাংলা · Bengali</span><div class="lang-row"><span>মোট টাকা</span><span>₹ ৬৮০.০০</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                    <div class="lang-card"><span class="lang-name">தமிழ் · Tamil</span><div class="lang-row"><span>மொத்த தொகை</span><span>₹ 680.00</span></div><div class="lang-shape" aria-hidden="true"><i></i><i class="num"></i></div></div>
+                </div>
+                <p class="blog-caption">Four scripts, one shape: the bars show what the reasoner sees. (Illustrative example.)</p>
+                <p>In early trials on Hindi, Kannada and Bengali documents, it recovered every table value, including Bengali digits. The same method is designed for Tamil, Telugu, Malayalam, Marathi, Gujarati and other Indian languages.</p>
+
+                <h3>Built for the DPDP era</h3>
+                <p>India&rsquo;s Digital Personal Data Protection Act, 2023 makes organisations responsible for the personal data they handle, even when an outside processor works on it. Keeping document text away from the AI model supports that duty by design.</p>
+                <ul class="blog-points">
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Less data shared.</b> The model receives the layout. Names, numbers and addresses stay in your environment.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>Smaller exposure.</b> A leak at the AI provider would not reveal the text of your documents, because it was never sent.</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i><span><b>In line with the safeguards.</b> The DPDP Rules, 2025 name obfuscation and masking among the security measures. Withholding the text follows the same principle.</span></li>
+                </ul>
+                <p class="blog-caption">Blind Document Reasoning supports DPDP compliance. It does not replace consent, notice, retention or breach obligations.</p>
 
                 <div class="blog-quote">The model proposes the structure. The document&rsquo;s own geometry decides.</div>
 
                 <h3>Honest limits</h3>
-                <p>Scanned documents need text recognition first, and layouts whose structure is carried only by meaning cannot be read from form alone. In those cases the right behaviour is to flag low confidence, not to guess.</p>
+                <p>The current version reads digital PDFs with selectable text. Scanned documents need text recognition first and are not supported yet. Layouts whose structure is carried only by meaning cannot be read from form alone. In those cases the right behaviour is to flag low confidence, not to guess.</p>
             </article>
         </div>
     </section>
